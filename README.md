@@ -23,11 +23,15 @@ A Star Schema was developed in Power BI to organise the transformed data and sup
 
 <img width="975" height="552" alt="image" src="https://github.com/user-attachments/assets/e55d17c7-3de8-45e1-b62f-1db94fe10b8f" />
 
-# 📊 Analysis & Insight Generation
+# Analysis & Insight Generation
 
 The dashboards provided insights into three main areas:
 
 ## 1. Sales Analysis
+
+<img width="975" height="527" alt="image" src="https://github.com/user-attachments/assets/13a1e8a2-afb2-49a5-b668-411121a8f54e" />
+
+
 
 - Patisserie demonstrated the highest sales performance among the product categories.
 
@@ -38,6 +42,9 @@ The dashboards provided insights into three main areas:
 - The average discount rate was 48.4%, indicating substantial discount usage that could potentially affect business profitability.
 
 ## 2. Product Analysis
+
+<img width="975" height="532" alt="image" src="https://github.com/user-attachments/assets/04ccf05d-528b-47c2-b471-940002bccec4" />
+
 
 - Milk Products recorded the lowest average selling price.
 
@@ -60,6 +67,7 @@ The dashboards provided insights into three main areas:
 - **DAX** – Creating calculated measures and KPIs.
 
 - **Microsoft Excel** – Dataset inspection and preparation.
+  
 
 ## 🎯 Knowledge & Skills Gained
 
