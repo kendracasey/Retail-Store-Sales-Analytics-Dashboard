@@ -2,7 +2,7 @@
 
 <img width="728" height="166" alt="image" src="https://github.com/user-attachments/assets/208ab1c9-04fa-43c8-a5c1-d21b83e1ae1b" />
 
-# 📌 Project Overview
+# Project Overview
 I developed an interactive Retail Store Sales Dashboard using Microsoft Power BI to analyse retail transaction data and identify meaningful business insights.
 The project involved extracting, transforming, and loading raw retail sales data, handling missing values, developing a data model, and creating interactive dashboards to explore sales performance and product trends. 
 
