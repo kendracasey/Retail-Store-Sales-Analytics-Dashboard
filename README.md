@@ -27,7 +27,7 @@ A Star Schema was developed in Power BI to organise the transformed data and sup
 
 The dashboards provided insights into three main areas:
 
-# 1. Sales Analysis
+## 1. Sales Analysis
 
 - Patisserie demonstrated the highest sales performance among the product categories.
 
@@ -37,7 +37,7 @@ The dashboards provided insights into three main areas:
 
 - The average discount rate was 48.4%, indicating substantial discount usage that could potentially affect business profitability.
 
-# 2. Product Analysis
+## 2. Product Analysis
 
 - Milk Products recorded the lowest average selling price.
 
@@ -45,13 +45,13 @@ The dashboards provided insights into three main areas:
 
 - Patisserie recorded the highest sales quantity, with 1,170 units sold.
 
-# 3. Overall Business Analysis
+## 3. Overall Business Analysis
 
 - Each customer spent an average of $5,027 over the three-year period.
 
 - The analysis covered sales performance and purchasing patterns across the dataset.
 
-# 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - **Microsoft Power BI** – Dashboard development and data visualisation.
 
@@ -61,7 +61,7 @@ The dashboards provided insights into three main areas:
 
 - **Microsoft Excel** – Dataset inspection and preparation.
 
-# 🎯 Knowledge & Skills Gained
+## 🎯 Knowledge & Skills Gained
 
 Through this project, I gained practical experience in:
 
@@ -76,4 +76,4 @@ Through this project, I gained practical experience in:
 - Interpreting visualised data to identify business trends and patterns.
 - Communicating findings through data-driven business insights.
 
-# Author - Kendra Casey
+## Author - Kendra Casey
