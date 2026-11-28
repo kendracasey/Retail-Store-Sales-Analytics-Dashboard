@@ -1,4 +1,3 @@
-# Retail Store Sales Analysis | Power BI Dashboard
 
 <img width="728" height="166" alt="image" src="https://github.com/user-attachments/assets/208ab1c9-04fa-43c8-a5c1-d21b83e1ae1b" />
 
@@ -8,11 +7,11 @@ The project involved extracting, transforming, and loading raw retail sales data
 
 The main objective was to transform raw data into meaningful insights that can support business analysis and data-driven decision-making.
 
-# 🔄 Project Workflow
+# Project Workflow
 
 <img width="975" height="310" alt="image" src="https://github.com/user-attachments/assets/c070eeb9-ecbd-4df5-8076-0585ef8b28bd" />
 
-# 🧹 Data Cleaning & Missing Value Treatment
+# Data Cleaning & Missing Value Treatment
 
 The imputation methods were selected according to the characteristics of each feature and the relationships between the available data.
 
